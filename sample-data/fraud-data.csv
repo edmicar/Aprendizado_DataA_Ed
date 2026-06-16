@@ -1,0 +1,2 @@
+FraudAssessmentId,ClaimId,PolicyNumber,AssessmentDate,FraudScore,FraudIndicators,InvestigationStatus,AssessorCode,Notes
+FRD-000001,CLM-000001,POL-2026-000003,2026-11-01,0.17,new_policy_quick_claim,Cleared,ASR-07,Caso simples - aprovado pelo assessor

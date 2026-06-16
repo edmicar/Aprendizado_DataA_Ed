@@ -1,0 +1,19 @@
+ProposalId,ProposalDate,ProspectName,LineOfBusiness,State,QuotedPremium,Status,Channel,AgentCode
+PROP-2026-000001,2026-03-24,Luciana Nascimento,Home,SP,7846.07,Accepted,Digital,AGT-049
+PROP-2026-000002,2026-05-18,Regional Services EIRELI,Business,MG,21963.5,Pending,Digital,AGT-014
+PROP-2026-000003,2026-07-02,Thiago Rocha,Life,RS,5792.32,Accepted,Broker,AGT-047
+PROP-2026-000004,2026-10-07,Gustavo Gonçalves Araújo,Health,RJ,3000,Accepted,Direct,AGT-048
+PROP-2026-000005,2026-10-04,Rafael Soares Dias,Auto,PR,5916.74,Accepted,Digital,AGT-016
+PROP-2026-000006,2026-12-23,Fernando Alves,Home,SP,8382.18,Accepted,Digital,AGT-009
+PROP-2026-000007,2026-01-05,Luiz Machado,Home,SP,9467.21,Accepted,Direct,AGT-013
+PROP-2026-000008,2026-04-27,Thiago Moreira Almeida,Auto,SP,2941.9,Expired,Direct,AGT-043
+PROP-2026-000009,2026-06-25,Inova Logística Ltda,Business,SC,8000,Expired,Broker,AGT-044
+PROP-2026-000010,2026-04-21,Omega Tech Ltda,Business,SP,25725.02,Accepted,Broker,AGT-016
+PROP-2026-000011,2026-10-04,Marcos Fernandes Souza,Life,RS,3265.43,Expired,Digital,AGT-039
+PROP-2026-000012,2026-11-28,Top Comércio ME,Business,RS,15320.2,Expired,Direct,AGT-014
+PROP-2026-000013,2026-11-15,Felipe Nunes Ribeiro,Life,PE,10008.62,Rejected,Direct,AGT-038
+PROP-2026-000014,2026-08-22,Daniela Campos,Auto,RJ,1529.79,Expired,Direct,AGT-015
+PROP-2026-000015,2026-09-26,Renata Campos,Auto,RJ,8386.33,Accepted,Broker,AGT-036
+PROP-2026-000016,2026-02-05,Renato Machado,Auto,DF,3487.78,Accepted,Broker,AGT-017
+PROP-2026-000017,2026-03-02,Sandra Almeida Teixeira,Life,SP,4658.28,Cancelled,Broker,AGT-012
+PROP-2026-000018,2026-04-19,Roberto Silva,Home,RJ,8440.72,Expired,Partnership,AGT-046

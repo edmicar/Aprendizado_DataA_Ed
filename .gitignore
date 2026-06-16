@@ -1,0 +1,52 @@
+# Pasta de treinamento interno (não subir ao repositório público)
+treinamento/
+
+# Documentação oficial e anotações pessoais (não subir)
+oficial_docs/
+
+# Suporte e explicações detalhadas (não subir)
+suporte-explicacoes/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Secrets
+.env
+*.pem
+*.key

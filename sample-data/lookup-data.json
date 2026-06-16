@@ -1,0 +1,63 @@
+{
+  "StateCd": {
+    "SP": "São Paulo",
+    "RJ": "Rio de Janeiro",
+    "MG": "Minas Gerais",
+    "RS": "Rio Grande do Sul",
+    "PR": "Paraná",
+    "BA": "Bahia",
+    "SC": "Santa Catarina",
+    "PE": "Pernambuco",
+    "CE": "Ceará",
+    "DF": "Distrito Federal",
+    "GO": "Goiás",
+    "PA": "Pará",
+    "ES": "Espírito Santo",
+    "MA": "Maranhão",
+    "AM": "Amazonas"
+  },
+  "LineOfBusiness": {
+    "Auto": "Automóvel",
+    "Home": "Residencial",
+    "Business": "Empresarial",
+    "Life": "Vida",
+    "Health": "Saúde"
+  },
+  "ClaimStatus": {
+    "Open": "Em Análise",
+    "Paid": "Pago",
+    "Denied": "Negado",
+    "Closed": "Encerrado"
+  },
+  "BillingStatus": {
+    "Paid": "Pago",
+    "Pending": "Pendente",
+    "Overdue": "Atrasado",
+    "Cancelled": "Cancelado"
+  },
+  "PaymentMethod": {
+    "CreditCard": "Cartão de Crédito",
+    "BankSlip": "Boleto Bancário",
+    "DirectDebit": "Débito Automático",
+    "PIX": "PIX"
+  },
+  "ProposalStatus": {
+    "Accepted": "Aceita",
+    "Rejected": "Recusada",
+    "Expired": "Expirada",
+    "Pending": "Em Negociação",
+    "Cancelled": "Cancelada"
+  },
+  "Channel": {
+    "Direct": "Venda Direta",
+    "Broker": "Corretor",
+    "Digital": "Plataforma Digital",
+    "Partnership": "Parceria"
+  },
+  "InvestigationStatus": {
+    "Cleared": "Liberado",
+    "Under Investigation": "Em Investigação",
+    "Pending Review": "Aguardando Revisão",
+    "Confirmed Fraud": "Fraude Confirmada"
+  }
+}
