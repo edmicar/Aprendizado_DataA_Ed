@@ -1,3 +1,7 @@
+# Pasta de apoio local (NÃO sobe para o Git)
+# Contém: lições aprendidas, scripts de apoio, anotações pessoais
+.apoio/
+
 # Pasta de treinamento interno (não subir ao repositório público)
 treinamento/
 
